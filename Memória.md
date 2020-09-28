@@ -26,6 +26,8 @@ No final da execução desse código, nosso vetor de conteúdo da memória `a` s
 
 Inicialmente foi alocado 5 bytes, em seguida, a função `Load Int Const` foi chamada, a Máquina Virtual interpretou essa memória como um inteiro de 4 bytes, sendo assim, apenas os primeiros 4 bytes do vetor de conteúdo foram utilizados nessa operação.
 
+Tenha em mente que os bytes não necessáriamente estarão nessa ordem, isso ira depender da Endianness de seu computador. Cuidado ao manipular os bytes de forma "crua" utilize sempre as instruções recomendadas. 
+
 
 
 
