@@ -41,7 +41,7 @@ Esse comando escreve "Hello World" na tela quantas vezes for declarado na variá
     .ISUB amount one        ; Subtrai 1 de amount -> amount = amount-one
     .PUSH amount            ; Salva amount na Stack
 
-    .CJMP 2                 ; Pulo condicional se Stack for diferente de 0 (.OUTS)
+    .CJMP 2                 ; Pulo condicional de duas instruções se a Stack for diferente de 0 (.OUTS)
     .RJMP 3                 ; Pulo relativo de 3 instruções (.FREE)
     .OUTS hw                ; Escreve na tela o conteúdo de hw ("Hello World")
     .RJMP -5                ; Pulo relativo voltando 5 instruções (.ISUB)
