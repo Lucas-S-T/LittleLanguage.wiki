@@ -21,3 +21,4 @@ Use o caracter .(ponto) antes de cada instrução.
 |Integer Mul | IMUL | (2) ID ID | .IMUL a b | a = a*b|
 |Integer Div | IDIV | (2) ID ID | .IDIV a b | a = a/b|
 |Integer Sub | ISUB | (2) ID ID | .ISUB a b | a = a-b|
+|Size| SIZE | (1) ID | .SIZE a | Salva na Stack o tamanho de a em bytes|
