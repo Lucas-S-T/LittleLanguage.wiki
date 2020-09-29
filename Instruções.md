@@ -23,3 +23,4 @@ Use o caracter .(ponto) antes de cada instrução.
 |Integer Sub | ISUB | (2) ID ID | .ISUB a b | a = a-b|
 |Size| SIZE | (1) ID | .SIZE a | Salva na Stack o tamanho de a em bytes|
 |Relative Jump| RJMP | (1) INT | .RJMP 2 | PC = PC+2 (Pula a próxima instrução)|
+|Conditional Jump| CJMP | (1) INT | .CJMP 2 | se Stack !=0 -> PC = PC+2 (Pula a próxima instrução)|
