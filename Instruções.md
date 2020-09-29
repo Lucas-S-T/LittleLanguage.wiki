@@ -17,3 +17,7 @@ Use o caracter .(ponto) antes de cada instrução.
 |Push Stack | PUSH | (1) ID | PUSH HW | Salva o conteúdo de HW na Stack|
 |Pop Stack | POP | (1) ID | POP HW | Aloca e salva o conteúdo da Stack em HW|
 |Include | INCLUDE | (1) STR | .INCLUDE "hw.ll" | Inclui o arquivo externo "hw.ll"|
+|Integer Add | IADD | (2) ID ID | .IADD a b | a = a+b|
+|Integer Mul | IMUL | (2) ID ID | .IMUL a b | a = a*b|
+|Integer Div | IDIV | (2) ID ID | .IDIV a b | a = a/b|
+|Integer Sub | ISUB | (2) ID ID | .ISUB a b | a = a-b|
