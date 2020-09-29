@@ -1,4 +1,4 @@
-# Hello World com função
+# Exemplo 1: Função
 Esse código apenas imprime "Hello World" na tela quando executado.
 
 ```
@@ -22,7 +22,7 @@ Esse código apenas imprime "Hello World" na tela quando executado.
 ```
 
 
-# Hello World **n** vezes
+# Exemplo 2: Pulos Condicionais e Relativos
 Esse comando escreve "Hello World" na tela quantas vezes for declarado na variável "c". 
 
 ```
